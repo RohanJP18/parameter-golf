@@ -1,0 +1,9 @@
+{
+  "name": "Own-base competitive: int5 MLP + int6 attn + BigramHash(10240) + SWA + Muon WD",
+  "val_loss": 0.0,
+  "bytes_total": 0,
+  "blurb": "Evolved from repo root train_gpt.py (not copied from other records). 10L, 3x MLP, SmearGate, XOR BigramHash 10240, mixed quant int5/int6, fp16 tok_emb + last-layer c_k, zstd-22, 3% prune, SWA start_frac=0.4, sliding eval stride=64. Replace val_loss/bytes_total after measured runs.",
+  "author": "",
+  "github_id": "",
+  "date": "2026-03-22"
+}
